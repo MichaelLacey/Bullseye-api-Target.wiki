@@ -16,18 +16,14 @@
 * Add reviews to a product
 * Load all reviews you have created
 * Update a current user's review for a product
-* Delete a current user's review for a 
+* Delete a current user's review for a product
 
 ## Themes
 * Be able to set light theme 
 * Be able to set dark theme 
-* Be able to create a theme with your choice of colors
-* Be able to delete or edit a theme a user created 
 
 ## Order History 
 * View all your orders
-* Sort your orders by total
-* Shows which product you buy the most
 
 # Bonus Features
 ## Location
